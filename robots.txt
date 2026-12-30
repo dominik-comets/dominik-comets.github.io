@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://dominik-comets.github.io/sitemap.xml
+Sitemap: dominik-comets.github.io/sitemap.xml
